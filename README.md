@@ -38,3 +38,7 @@ details.
 - The input numbers are at the top of `monswitch.c`. They are specific to
   this monitor: `0x05` is the Mac and `0x07` is Linux.
 - Linux needs access to `/dev/i2c-*`. Installing `ddcutil` sets that up.
+
+## License
+
+[MIT License, minus Claude](LICENSE) excludes Anthropic’s Claude models from the permission to use this software.
